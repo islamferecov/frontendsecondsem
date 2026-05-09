@@ -1,0 +1,35 @@
+p {
+    font-family: "Montserrat", sans-serif;
+    font-size: 30px;
+    color: #faead6;
+}
+
+body {
+    background-color: #000000;
+    background-image:url("https://www.mos.org/sites/default/files/styles/max_2600x2600/public/2024-05/Earth-Around-Us-First-Photograph-16x9.jpg?itok=cVKSJtSS");
+    background-size: 100% auto;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+li {
+    color: rgb(250, 234, 214);
+    font-family: "Montserrat", sans-serif;
+    margin-left: 30px;
+    
+}
+
+#btn {
+    font-family: "Montserrat", sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    height: 50px;
+    width: 150px;
+    border-radius: 30px;
+    background-color: #ff7f50;
+}
+
+.sdiv {
+    margin-bottom: 160px;
+}
+
